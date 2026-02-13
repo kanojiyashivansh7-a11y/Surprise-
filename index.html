@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You my Rasgulla 🥹💗</title>
+
+<style>
+body{
+  margin:0;
+  font-family:"Comic Sans MS", cursive;
+  background:#fff3e8;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  overflow:hidden;
+}
+.card{
+  background:#fff8ec;
+  padding:30px;
+  border-radius:20px;
+  width:90%;
+  max-width:420px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,.15);
+  animation:fade 0.8s ease;
+}
+.hidden{display:none;}
+button{
+  background:#d9653b;
+  color:white;
+  border:none;
+  padding:10px 18px;
+  border-radius:25px;
+  font-size:15px;
+  cursor:pointer;
+  margin:5px;
+}
+button.back{background:#999;}
+button:hover{transform:scale(1.05);}
+.box{background:#e8f3d8;padding:15px;border-radius:12px;margin:15px 0;}
+.note{background:#fff0c9;padding:15px;border-radius:12px;margin:15px 0;}
+img{
+  width:120px;
+  height:120px;
+  border-radius:15px;
+  object-fit:cover;
+  margin:8px;
+}
+@keyframes fade{
+  from{opacity:0;transform:translateY(15px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.heart{
+  position:absolute;
+  bottom:-20px;
+  font-size:18px;
+  animation:float 6s linear infinite;
+  opacity:.6;
+}
+@keyframes float{
+  from{transform:translateY(0)}
+  to{transform:translateY(-110vh)}
+}
+a.song{
+  display:block;
+  margin:10px 0;
+  color:#d9653b;
+  font-weight:bold;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="card" id="p1">
+  <h1>
+Hey you my babe 💗  
+I know maine aapko bahut pareshan kiya.  
+Aapse bina mujhe chain nahi milta.  
+Aapse bina din adhoora lagta hai.  
+Kabhi lagta hai bhagwan ne mujhe kaise itni special ladki di.  
+Haan thodi strict ho, chapal bhi maar sakti ho 😂  
+Par babe, main apni poori zindagi tumhare saath bitana chahta hoon.  
+Bas mera haath pakad ke mere saath ladna 🥹💖
+  </h1>
+  <div class="box">I made something just for you.</div>
+  <button onclick="go(1)">Next 💕</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="card hidden" id="p2">
+  <h1>One Small Request 🥺</h1>
+  <div class="box">
+Please read this till the end.  
+Tu na hona mujhse kabhi juda.  
+Maaf karna agar main zyada possessive tha.  
+Kabhi zyada ladta hoon kyunki gussa wala hoon 😅  
+Par jab tum muskurati ho na, sab bhool jata hoon.  
+Tum bohot khoobsurat ho 💖
+  </div>
+  <button class="back" onclick="back(2)">⬅ Back</button>
+  <button onclick="go(2)">Next 💗</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="card hidden" id="p3">
+  <h1>This Is You ✨</h1>
+
+  <img src="https://i.postimg.cc/wjmyGNQ9/Whats-App-Image-2026-02-10-at-9-21-21-PM.jpg">
+  <img src="https://i.postimg.cc/50TjgNQC/Whats-App-Image-2026-02-10-at-9-25-26-PM.jpg">
+
+  <div class="note">
+You are stronger than you think.<br><br>
+Your smile fixes my worst days.<br><br>
+You make normal moments special.<br><br>
+I admire you silently every day.<br><br>
+Your kindness shows in everything you do.<br><br>
+You are beautiful inside and out.<br><br>
+Never doubt yourself.<br><br>
+You mean the world to me 💖
+  </div>
+
+  <button class="back" onclick="back(3)">⬅ Back</button>
+  <button onclick="go(3)">Next 💖</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="card hidden" id="p4">
+  <div class="note">
+Thank you for reading all of this patiently.<br><br>
+I know it took time and attention.<br><br>
+I made this because words alone didn’t feel enough.<br><br>
+No matter what happens, I respect you deeply.<br><br>
+You’ll always matter to me.<br><br>
+This wasn’t a joke or a trend.<br><br>
+It came straight from my heart.<br><br>
+Sometimes things went wrong because of misunderstandings.<br><br>
+I regret my mistakes deeply.<br><br>
+I am trying to improve myself every day.<br><br>
+This page is my honest effort.
+  </div>
+
+  <button class="back" onclick="back(4)">⬅ Back</button>
+  <button onclick="go(4)">Next 💭</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="card hidden" id="p5">
+  <h1>
+The dream we saw together 🥹💗  
+A happy family.  
+Two cute kids.  
+Far away from all problems.
+  </h1>
+
+  <img src="https://i.postimg.cc/wvCTJfnt/Whats-App-Image-2026-02-10-at-9-21-54-PM.jpg">
+
+  <button class="back" onclick="back(5)">⬅ Back</button>
+  <button onclick="go(5)">Next 💗</button>
+</div>
+
+<!-- PAGE 6 -->
+<div class="card hidden" id="p6">
+  <h1>Our Songs 🎶</h1>
+
+  <a class="song" href="https://youtu.be/mBqkl6TphEQ" target="_blank">🎧 Play Song One</a>
+  <a class="song" href="https://youtu.be/GZa_b_FuI4o" target="_blank">🎶 Play Song Two</a>
+  <a class="song" href="https://youtu.be/_KaFRSkWkTw" target="_blank">❤️ Play Song Three</a>
+
+  <button class="back" onclick="back(6)">⬅ Back</button>
+  <button onclick="go(6)">Last Page 💝</button>
+</div>
+
+<!-- PAGE 7 -->
+<div class="card hidden" id="p7">
+  <h1>
+Always with you 💌  
+Never judge yourself.  
+Your voice, your eyes, everything is beautiful.  
+Never feel underconfident.
+  </h1>
+  <div class="note">
+Thank you for reading this till the end.<br><br>
+You really mean a lot to me 💖
+  </div>
+  <button class="back" onclick="back(7)">⬅ Back</button>
+</div>
+
+<script>
+function go(n){
+  document.getElementById("p"+n).classList.add("hidden");
+  document.getElementById("p"+(n+1)).classList.remove("hidden");
+}
+function back(n){
+  document.getElementById("p"+n).classList.add("hidden");
+  document.getElementById("p"+(n-1)).classList.remove("hidden");
+}
+function heart(){
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="💖";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=(4+Math.random()*3)+"s";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),6000);
+}
+setInterval(heart,500);
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
